@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contacts</string>
+    <string name="titre_contacts">Mes contacts</string>
+    <string name="nb_contacts">%d contact(s)</string>
+    <string name="ajouter_contact">Ajouter un contact</string>
+    <string name="aucun_contact">Aucun contact. Appuyez sur « Ajouter un contact ».</string>
+
+    <string name="nouveau_contact">Nouveau contact</string>
+    <string name="modifier_contact">Modifier le contact</string>
+    <string name="hint_nom">Nom</string>
+    <string name="hint_prenom">Prénom</string>
+    <string name="hint_telephone">Numéro de téléphone</string>
+    <string name="champ_obligatoire">Champ obligatoire</string>
+
+    <string name="enregistrer">Enregistrer</string>
+    <string name="supprimer">Supprimer</string>
+    <string name="annuler">Annuler</string>
+
+    <string name="confirm_suppression">Supprimer %s ?</string>
+    <string name="confirm_suppression_simple">Supprimer ce contact ?</string>
+    <string name="contact_ajoute">Contact ajouté</string>
+    <string name="contact_modifie">Contact modifié</string>
+    <string name="contact_supprime">Contact supprimé</string>
+    <string name="hint_recherche">Rechercher (nom, prénom, téléphone)</string>
+    <string name="aucun_resultat">Aucun contact ne correspond à la recherche.</string>
+</resources>
